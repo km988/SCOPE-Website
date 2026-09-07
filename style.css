@@ -1,4 +1,4 @@
-/* SCOPE elevated website design */
+/* SCOPE website styling */
 :root {
   --blue: #1d4ed8;
   --blue-dark: #1e3a8a;
@@ -34,6 +34,10 @@ body {
   line-height: 1.75;
 }
 
+main {
+  background: transparent;
+}
+
 img {
   max-width: 100%;
   display: block;
@@ -61,8 +65,8 @@ header {
   top: 0;
   z-index: 20;
   background: rgba(255, 255, 255, 0.96);
-  border-bottom: 1px solid rgba(148, 163, 184, 0.18);
-  backdrop-filter: blur(16px);
+  border-bottom: 1px solid rgba(148, 163, 184, 0.16);
+  backdrop-filter: blur(8px);
 }
 
 .navbar {
@@ -121,6 +125,8 @@ header {
 
 .hero-copy {
   max-width: 700px;
+  text-align: center;
+  margin: 0 auto;
 }
 
 .hero-title {
@@ -140,15 +146,17 @@ header {
 }
 
 .hero-subtitle {
-  margin: 1.75rem 0;
+  margin: 1.75rem auto;
   color: var(--gray);
   font-size: 1.1rem;
   max-width: 680px;
+  text-align: center;
 }
 
 .hero-actions {
   display: flex;
   flex-wrap: wrap;
+  justify-content: center;
   gap: 1rem;
 }
 
@@ -166,9 +174,9 @@ header {
 }
 
 .btn-primary {
-  background: linear-gradient(135deg, var(--blue), var(--blue-light));
+  background: var(--blue);
   color: var(--white);
-  box-shadow: 0 18px 40px rgba(59, 130, 246, 0.18);
+  box-shadow: 0 8px 18px rgba(42, 93, 159, 0.14);
 }
 
 .btn-primary:hover {
@@ -176,8 +184,8 @@ header {
 }
 
 .btn-secondary {
-  background: rgba(255, 255, 255, 0.94);
-  border: 1px solid rgba(29, 78, 216, 0.2);
+  background: #ffffff;
+  border: 1px solid rgba(31, 59, 91, 0.15);
   color: var(--blue-dark);
 }
 
@@ -189,6 +197,7 @@ header {
   box-shadow: var(--shadow);
   display: grid;
   gap: 1.5rem;
+  text-align: center;
 }
 
 .hero-panel h3 {
@@ -211,6 +220,17 @@ header {
 .section-title {
   text-align: center;
   margin-bottom: 2rem;
+}
+
+.section-title p,
+.mission-copy,
+.feature-card,
+.interest-panel,
+.interest-panel p,
+.footer-text,
+.footer-contact,
+.footer-bottom p {
+  text-align: center;
 }
 
 .section-title h2 {
@@ -241,6 +261,17 @@ header {
 }
 
 /* Feature cards */
+.team-group {
+  margin-top: 2rem;
+}
+
+.team-group h3 {
+  margin: 0 0 1.25rem;
+  color: var(--blue-dark);
+  font-size: 1.6rem;
+  text-align: center;
+}
+
 .card-grid {
   display: grid;
   gap: 1.5rem;
@@ -254,6 +285,10 @@ header {
   padding: 2rem;
   box-shadow: 0 16px 35px rgba(15, 23, 42, 0.08);
   transition: transform 0.25s ease, border-color 0.25s ease, box-shadow 0.25s ease;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
 }
 
 .feature-card:hover {
@@ -264,15 +299,57 @@ header {
 
 .feature-card h3 {
   margin-top: 0;
-  margin-bottom: 1rem;
+  margin-bottom: 0.4rem;
   color: var(--blue-dark);
   font-size: 1.18rem;
+  text-align: center;
+}
+
+.team-photo {
+  width: 100%;
+  max-width: 220px;
+  height: 220px;
+  object-fit: cover;
+  object-position: center top;
+  display: block;
+  border-radius: 12px;
+  margin: 0 auto 1rem;
+  border: 1px solid rgba(15, 23, 42, 0.08);
+  background: linear-gradient(135deg, rgba(96, 165, 250, 0.12), rgba(59, 130, 246, 0.04));
+}
+
+.role-tag {
+  margin: 0 0 0.3rem;
+  color: var(--blue);
+  font-weight: 700;
+  letter-spacing: 0.02em;
+  text-align: center;
+}
+
+.location-tag {
+  margin: 0 0 0.9rem;
+  color: var(--gray);
+  font-size: 0.95rem;
+  text-align: center;
+  font-weight: 600;
 }
 
 .feature-card p {
   margin: 0;
   color: var(--gray);
   line-height: 1.8;
+  text-align: center;
+}
+
+.empty-photo {
+  width: 100%;
+  max-width: 220px;
+  height: 220px;
+  display: block;
+  border-radius: 12px;
+  margin: 0 auto 1rem;
+  border: 1px solid rgba(15, 23, 42, 0.08);
+  background: linear-gradient(135deg, rgba(148, 163, 184, 0.18), rgba(15, 23, 42, 0.06));
 }
 
 /* Interest section */
